@@ -16,13 +16,13 @@
 * `has_many comments`
 
 ## `posts`
-| column_name  | data_type | details                                |
-|--------------|-----------|----------------------------------------|
-| `id`         | integer   | not null, primary key                  |
-| `user_id`    | integer   | not null, indexed, unique, foreign key |
-| `caption`    | text      | not null                               |
-| `created_at` | datetime  | not null                               |
-| `updated_at` | datetime  | not null                               |
+| column_name  | data_type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `caption`    | text      | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 
 * `user_id` references `users`
 * index on `user_id`
