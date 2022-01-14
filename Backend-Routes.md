@@ -16,7 +16,7 @@
 ### `posts`
 * `GET /api/posts` - returns relevant posts
 * `GET /api/posts/:id` - returns one specific post
-* `POST /api/posts` - creates/uploads a post
+* `POST /api/posts` - create/upload a post
 * `PATCH /api/posts/:id` - edit/update a post
 * `DELETE /api/posts/:id` - remove/delete a post
 
