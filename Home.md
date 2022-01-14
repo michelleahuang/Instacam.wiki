@@ -4,4 +4,4 @@ Welcome to the Instacam wiki!
 * [Database Schema](https://github.com/michelleahuang/Instacam/wiki/Database-Schema)
 * [Sample State](#)
 * [Frontend Routes and Components](#)
-* [Backend Routes](#)
+* [Backend Routes](https://github.com/michelleahuang/Instacam/wiki/Backend-Routes)
