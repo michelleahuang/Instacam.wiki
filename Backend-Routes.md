@@ -6,7 +6,7 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users/:id` - returns a user's information/profile
+* `GET /api/users/:id` - returns a user's information/Instacam profile
 * `POST /api/users` - signs up a new user
 
 ### `session`
