@@ -14,5 +14,7 @@
   * `PostForm`
 * `/posts/:postId`
   * `PostShow`
+  * `CommentIndex`
+    * `CommentIndexItem`
 * `/posts/:postId/edit`
   * `PostForm`
