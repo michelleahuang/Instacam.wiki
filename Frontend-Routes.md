@@ -15,4 +15,4 @@
 * `/posts/:postId`
   * `PostShow`
 * `/posts/:postId/edit`
-  * `PostEdit`
+  * `PostForm`
