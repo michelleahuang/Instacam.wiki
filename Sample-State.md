@@ -1,0 +1,132 @@
+```js
+{
+    entities: {
+        users: {
+            1: {
+                id: 1,
+                username: "beyonce"
+            }, 
+            2: {
+                id: 2,
+                username: "dessertsbyangie"
+            }, 
+            3: {
+                id: 3,
+                username: "cynthiaviews_"
+            },
+            4: {
+                id: 4,
+                username: "_jani_favs"
+            }
+        },
+        posts: {
+            1: {
+                id: 1,
+                userId: 1,
+                caption: "SF.. you were amazing!"
+            },
+            2: {    
+                id: 2,
+                userId: 2,
+                caption: "Chocolate cupcakes with buttercream frosting"
+            }, 
+            3: {
+                id: 3,
+                userId: 3,
+                caption: "LA sunsets are unreal..."
+            },
+            4: {
+                id: 4,
+                userId: 4,
+                caption: "It's holiday nails season!"
+            }, 
+            5: {
+                id: 5,
+                userId: 4,
+                caption: "January favorites - love!"
+            }
+        },
+        likes: {
+            1: {
+                id: 1,
+                userId: 1,
+                postId: 2
+            },
+            2: {
+                id: 2,
+                userId: 2,
+                postId: 3
+            },
+            3: {
+                id: 3,
+                userId: 2,
+                postId: 4
+            },
+            4: {
+                id: 4,
+                userId: 3,
+                postId: 1
+            },
+            5: {
+                id: 5,
+                userId: 3,
+                postId: 2
+            },
+            6: {
+                id: 6,
+                userId: 4,
+                postId: 5
+            }
+        },
+        comments: {
+            1: {
+                id: 1,
+                userId: 1,
+                postId: 2,
+                body: "Looks so yummy!"
+            },
+            2: {
+                id: 2,
+                userId: 2,
+                postId: 3,
+                body: "Wow, that's such a good view!"
+            }, 
+            3: {
+                id: 3,
+                userId: 3,
+                postId: 4,
+                body: "That's what I want for my next set of nails!"
+            }, 
+            4: {
+                id: 4,
+                userId: 3,
+                postId: 5,
+                body: "I'm getting myself some of those!"
+            }, 
+            5: {
+                id: 5,
+                userId: 4,
+                postId: 1,
+                body: "Your concert was amazing!"
+            }, 
+            6: {
+                id: 6,
+                userId: 4,
+                postId: 1,
+                body: "Ugh, wish I was there!"
+            }
+        }
+    },
+    session: {
+        currentUserId: 1
+    }, 
+    ui: {
+        loading: true/false,
+        modal: true/false
+    }, 
+    errors: {
+        login: ["Incorrect username/password combination"],
+        postForm: ["Post caption cannot be blank"]
+    }
+}
+```
