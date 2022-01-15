@@ -22,7 +22,7 @@ Instacam, an Instagram clone, is a social media application that allows users to
 ### 6. Profile and Dashboard (2.5 days)
 * Logged in users have a profile that displays all of their posts
 * Logged in users can view other users' profiles and their posts
-* Logged in users have a dashboard that displays the posts of the users they are following
+* Logged in users have a dashboard that displays the posts of all users
 ### 7. Production README (0.5 days)
 
 
