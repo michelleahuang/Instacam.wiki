@@ -125,8 +125,10 @@
         modal: true/false
     }, 
     errors: {
-        login: ["Incorrect username/password combination"],
-        postForm: ["Post caption cannot be blank"]
+        loginErrors: ["Incorrect username/password combination"],
+        sessionErrors: ["Session expired"],
+        postErrors: ["Post caption cannot be blank"],
+        commentErrors: ["Comment body cannot be blank"]
     }
 }
 ```
