@@ -126,7 +126,7 @@
     }, 
     errors: {
         loginErrors: ["Incorrect username/password combination"],
-        sessionErrors: ["Session expired"],
+        session: ["Session expired"],
         postErrors: ["Post caption cannot be blank"],
         commentErrors: ["Comment body cannot be blank"]
     }
