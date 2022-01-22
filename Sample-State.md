@@ -118,7 +118,7 @@
         }
     },
     session: {
-        currentUserId: 1
+        id: 1
     }, 
     ui: {
         loading: true/false,
