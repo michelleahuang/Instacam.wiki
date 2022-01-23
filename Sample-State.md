@@ -4,19 +4,27 @@
         users: {
             1: {
                 id: 1,
-                username: "beyonce"
+                username: "beyonce",
+                name: "Beyonce Knowles",
+                email: "beyonce@gmail.com"
             }, 
             2: {
                 id: 2,
-                username: "dessertsbyangie"
+                username: "dessertsbyangie",
+                name: "Angie Lee",
+                email: "angie@gmail.com"
             }, 
             3: {
                 id: 3,
-                username: "cynthiaviews_"
+                username: "cynthiaviews_",
+                name: "Cynthia Huang",
+                email: "cynthiahuang@gmail.com"
             },
             4: {
                 id: 4,
-                username: "_jani_favs"
+                username: "_jani_favs",
+                name: "Janice Lam",
+                email: "janicelam@gmail.com"
             }
         },
         posts: {
