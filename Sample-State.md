@@ -133,10 +133,10 @@
         modal: true/false
     }, 
     errors: {
-        loginErrors: ["Incorrect username/password combination"],
+        login: ["Incorrect username/password combination"],
         session: ["Session expired"],
-        postErrors: ["Post caption cannot be blank"],
-        commentErrors: ["Comment body cannot be blank"]
+        post: ["Post caption cannot be blank"],
+        comment: ["Comment body cannot be blank"]
     }
 }
 ```
