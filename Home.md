@@ -1,4 +1,4 @@
-Welcome to the Instacam wiki!
+Welcome to the [Instacam](https://the-instacam.herokuapp.com/#/login) wiki!
 
 * [MVP List](https://github.com/michelleahuang/Instacam/wiki/MVP-List)
 * [Database Schema](https://github.com/michelleahuang/Instacam/wiki/Database-Schema)
